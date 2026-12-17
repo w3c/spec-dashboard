@@ -1078,6 +1078,66 @@
     "issues": [
       {
         "state": "open",
+        "number": 189,
+        "created_at": "2026-12-16T19:26:08Z",
+        "closed_at": null,
+        "title": "Invoke report event timing directly from Paint Timing's mark paint timing",
+        "labels": [],
+        "assignee": null,
+        "isPullRequest": false
+      },
+      {
+        "state": "open",
+        "number": 188,
+        "created_at": "2026-12-16T19:26:07Z",
+        "closed_at": null,
+        "title": "Should resolving a deferred interactionId flush ready Event Timing entries immediately?",
+        "labels": [],
+        "assignee": null,
+        "isPullRequest": false
+      },
+      {
+        "state": "open",
+        "number": 187,
+        "created_at": "2026-12-16T19:26:05Z",
+        "closed_at": null,
+        "title": "Handle nested event loops (e.g. alert()) while an Event Timing entry is active",
+        "labels": [],
+        "assignee": null,
+        "isPullRequest": false
+      },
+      {
+        "state": "open",
+        "number": 185,
+        "created_at": "2026-12-16T19:25:21Z",
+        "closed_at": null,
+        "title": "Integrate PaintTimingMixin and paint-timing flush",
+        "labels": [],
+        "assignee": null,
+        "isPullRequest": true
+      },
+      {
+        "state": "closed",
+        "number": 184,
+        "created_at": "2026-12-16T16:43:18Z",
+        "closed_at": "2026-12-16T19:23:26Z",
+        "title": "Integrate PaintTimingMixin and paint-timing flush",
+        "labels": [],
+        "assignee": null,
+        "isPullRequest": true
+      },
+      {
+        "state": "closed",
+        "number": 183,
+        "created_at": "2026-12-16T16:17:30Z",
+        "closed_at": "2026-12-16T16:43:21Z",
+        "title": "Integrate PaintTimingMixin and paint-timing flush",
+        "labels": [],
+        "assignee": null,
+        "isPullRequest": true
+      },
+      {
+        "state": "open",
         "number": 181,
         "created_at": "2026-12-14T03:15:49Z",
         "closed_at": null,
@@ -5409,6 +5469,26 @@
     "recTrack": true,
     "issues": [
       {
+        "state": "open",
+        "number": 190,
+        "created_at": "2026-12-16T15:27:33Z",
+        "closed_at": null,
+        "title": "Use USVString for LargestContentfulPaint.url",
+        "labels": [],
+        "assignee": null,
+        "isPullRequest": true
+      },
+      {
+        "state": "open",
+        "number": 189,
+        "created_at": "2026-12-16T15:27:31Z",
+        "closed_at": null,
+        "title": "Modernize anchors, metadata, and fix CSS transforms link",
+        "labels": [],
+        "assignee": null,
+        "isPullRequest": true
+      },
+      {
         "state": "closed",
         "number": 188,
         "created_at": "2026-12-15T16:38:22Z",
@@ -7392,9 +7472,19 @@
     "issues": [
       {
         "state": "open",
+        "number": 58,
+        "created_at": "2026-12-16T16:17:27Z",
+        "closed_at": null,
+        "title": "Queue non-rendering entries behind pending paints and export flush algorithm",
+        "labels": [],
+        "assignee": null,
+        "isPullRequest": true
+      },
+      {
+        "state": "closed",
         "number": 57,
         "created_at": "2026-12-15T23:51:29Z",
-        "closed_at": null,
+        "closed_at": "2026-12-16T14:26:54Z",
         "title": "Fix `should add entry` anchor to point to timing-entrytypes-registry",
         "labels": [],
         "assignee": null,
@@ -7411,10 +7501,10 @@
         "isPullRequest": true
       },
       {
-        "state": "open",
+        "state": "closed",
         "number": 55,
         "created_at": "2026-12-15T14:09:54Z",
-        "closed_at": null,
+        "closed_at": "2026-12-16T14:26:56Z",
         "title": "Broken links in Long Animation Frames API",
         "labels": [],
         "assignee": null,
@@ -7959,6 +8049,16 @@
     },
     "recTrack": true,
     "issues": [
+      {
+        "state": "open",
+        "number": 225,
+        "created_at": "2026-12-17T06:06:22Z",
+        "closed_at": null,
+        "title": "editorial: Fix the HTML comment opener in the page load example",
+        "labels": [],
+        "assignee": null,
+        "isPullRequest": true
+      },
       {
         "state": "closed",
         "number": 224,
@@ -13380,9 +13480,29 @@
     "issues": [
       {
         "state": "open",
+        "number": 148,
+        "created_at": "2026-12-17T04:39:48Z",
+        "closed_at": null,
+        "title": "Return paint-timed entries directly from reporting hooks instead of queueing and re-splitting",
+        "labels": [],
+        "assignee": null,
+        "isPullRequest": false
+      },
+      {
+        "state": "open",
+        "number": 147,
+        "created_at": "2026-12-16T21:05:29Z",
+        "closed_at": null,
+        "title": "Shared task-end \"no visible effect\" / fallback hook for task-or-paint specs",
+        "labels": [],
+        "assignee": null,
+        "isPullRequest": false
+      },
+      {
+        "state": "closed",
         "number": 146,
         "created_at": "2026-12-16T01:01:24Z",
-        "closed_at": null,
+        "closed_at": "2026-12-16T14:52:15Z",
         "title": "Modernize spec metadata, exports, anchors, and editorial hygiene",
         "labels": [],
         "assignee": null,
@@ -13393,7 +13513,7 @@
         "number": 145,
         "created_at": "2026-12-15T19:05:06Z",
         "closed_at": null,
-        "title": "Add after paint-timing flush hook and preserve entry navigationId",
+        "title": "Extract flush paint timings with direct downstream calls and preserve navigationId",
         "labels": [],
         "assignee": "noamr",
         "isPullRequest": true
@@ -21419,6 +21539,16 @@
     "recTrack": true,
     "issues": [
       {
+        "state": "open",
+        "number": 110,
+        "created_at": "2026-12-17T05:35:42Z",
+        "closed_at": null,
+        "title": "What happens to requestIdleCallback() on a window whose iframe was removed?",
+        "labels": [],
+        "assignee": null,
+        "isPullRequest": false
+      },
+      {
         "state": "closed",
         "number": 109,
         "created_at": "2026-11-11T17:11:03Z",
@@ -22720,6 +22850,16 @@
     },
     "recTrack": true,
     "issues": [
+      {
+        "state": "open",
+        "number": 442,
+        "created_at": "2026-12-16T21:35:41Z",
+        "closed_at": null,
+        "title": "Define when a PerformanceResourceTiming entry counts toward \"dropped entries count\"",
+        "labels": [],
+        "assignee": null,
+        "isPullRequest": false
+      },
       {
         "state": "closed",
         "number": 441,
