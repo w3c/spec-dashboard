@@ -371,6 +371,236 @@
     "issues": [
       {
         "state": "open",
+        "number": 1032,
+        "created_at": "2026-12-26T07:41:47Z",
+        "closed_at": null,
+        "title": "Distinguish readTensor rejections from synchronous errors on exported tensors",
+        "labels": [],
+        "assignee": null,
+        "isPullRequest": true
+      },
+      {
+        "state": "open",
+        "number": 1031,
+        "created_at": "2026-12-26T07:34:54Z",
+        "closed_at": null,
+        "title": "Check context loss before building quantizeLinear and dequantizeLinear",
+        "labels": [],
+        "assignee": null,
+        "isPullRequest": true
+      },
+      {
+        "state": "open",
+        "number": 1030,
+        "created_at": "2026-12-26T07:34:43Z",
+        "closed_at": null,
+        "title": "Apply the alpha and beta defaults in five WebNN emulation examples",
+        "labels": [],
+        "assignee": null,
+        "isPullRequest": true
+      },
+      {
+        "state": "open",
+        "number": 1029,
+        "created_at": "2026-12-26T07:34:31Z",
+        "closed_at": null,
+        "title": "Use the context being lost for cleanup and skip already destroyed tensors",
+        "labels": [],
+        "assignee": null,
+        "isPullRequest": true
+      },
+      {
+        "state": "open",
+        "number": 1028,
+        "created_at": "2026-12-26T07:34:04Z",
+        "closed_at": null,
+        "title": "Check context loss before building quantizeLinear and dequantizeLinear",
+        "labels": [],
+        "assignee": null,
+        "isPullRequest": false
+      },
+      {
+        "state": "open",
+        "number": 1027,
+        "created_at": "2026-12-26T07:33:53Z",
+        "closed_at": null,
+        "title": "Apply the alpha and beta defaults in five WebNN emulation examples",
+        "labels": [],
+        "assignee": null,
+        "isPullRequest": false
+      },
+      {
+        "state": "open",
+        "number": 1026,
+        "created_at": "2026-12-26T07:33:37Z",
+        "closed_at": null,
+        "title": "Use the context being lost for cleanup and skip already destroyed tensors",
+        "labels": [],
+        "assignee": null,
+        "isPullRequest": false
+      },
+      {
+        "state": "open",
+        "number": 1025,
+        "created_at": "2026-12-26T07:32:42Z",
+        "closed_at": null,
+        "title": "Bind the GPU device when returning an exported MLTensor",
+        "labels": [],
+        "assignee": null,
+        "isPullRequest": true
+      },
+      {
+        "state": "open",
+        "number": 1024,
+        "created_at": "2026-12-26T07:32:31Z",
+        "closed_at": null,
+        "title": "Give copied operator outputs independent shapes and leave their input names unset",
+        "labels": [],
+        "assignee": null,
+        "isPullRequest": true
+      },
+      {
+        "state": "open",
+        "number": 1023,
+        "created_at": "2026-12-26T07:32:19Z",
+        "closed_at": null,
+        "title": "Create the cast() result with the requested data type",
+        "labels": [],
+        "assignee": null,
+        "isPullRequest": true
+      },
+      {
+        "state": "open",
+        "number": 1022,
+        "created_at": "2026-12-26T07:31:52Z",
+        "closed_at": null,
+        "title": "Bind the GPU device when returning an exported MLTensor",
+        "labels": [],
+        "assignee": null,
+        "isPullRequest": false
+      },
+      {
+        "state": "open",
+        "number": 1021,
+        "created_at": "2026-12-26T07:31:41Z",
+        "closed_at": null,
+        "title": "Give copied operator outputs independent shapes and leave their input names unset",
+        "labels": [],
+        "assignee": null,
+        "isPullRequest": false
+      },
+      {
+        "state": "open",
+        "number": 1020,
+        "created_at": "2026-12-26T07:31:33Z",
+        "closed_at": null,
+        "title": "Create the cast() result with the requested data type",
+        "labels": [],
+        "assignee": null,
+        "isPullRequest": false
+      },
+      {
+        "state": "open",
+        "number": 1019,
+        "created_at": "2026-12-26T07:31:25Z",
+        "closed_at": null,
+        "title": "Bind the validated convTranspose2d() options before computing output sizes",
+        "labels": [],
+        "assignee": null,
+        "isPullRequest": true
+      },
+      {
+        "state": "open",
+        "number": 1018,
+        "created_at": "2026-12-26T07:30:39Z",
+        "closed_at": null,
+        "title": "convTranspose2d() output size calculation uses unbound option values",
+        "labels": [],
+        "assignee": null,
+        "isPullRequest": false
+      },
+      {
+        "state": "open",
+        "number": 1017,
+        "created_at": "2026-12-26T07:30:31Z",
+        "closed_at": null,
+        "title": "Validate the length of resample2d() axes",
+        "labels": [],
+        "assignee": null,
+        "isPullRequest": true
+      },
+      {
+        "state": "open",
+        "number": 1016,
+        "created_at": "2026-12-26T07:30:22Z",
+        "closed_at": null,
+        "title": "Handle graph inputs and constants during build() traversal",
+        "labels": [],
+        "assignee": null,
+        "isPullRequest": true
+      },
+      {
+        "state": "open",
+        "number": 1015,
+        "created_at": "2026-12-26T07:29:57Z",
+        "closed_at": null,
+        "title": "resample2d() does not check the required number of axes",
+        "labels": [],
+        "assignee": null,
+        "isPullRequest": false
+      },
+      {
+        "state": "open",
+        "number": 1014,
+        "created_at": "2026-12-26T07:29:49Z",
+        "closed_at": null,
+        "title": "build() follows an unset operator at graph leaves and misses destroyed constant tensors",
+        "labels": [],
+        "assignee": null,
+        "isPullRequest": false
+      },
+      {
+        "state": "open",
+        "number": 1013,
+        "created_at": "2026-12-26T07:29:40Z",
+        "closed_at": null,
+        "title": "Extend the matmul() output shape with the two matrix dimensions",
+        "labels": [],
+        "assignee": null,
+        "isPullRequest": true
+      },
+      {
+        "state": "open",
+        "number": 1012,
+        "created_at": "2026-12-26T07:28:58Z",
+        "closed_at": null,
+        "title": "matmul() appends a list as a single output dimension",
+        "labels": [],
+        "assignee": null,
+        "isPullRequest": false
+      },
+      {
+        "state": "open",
+        "number": 1011,
+        "created_at": "2026-12-26T07:27:47Z",
+        "closed_at": null,
+        "title": "Apply the permutation to the output shape of transpose()",
+        "labels": [],
+        "assignee": null,
+        "isPullRequest": true
+      },
+      {
+        "state": "open",
+        "number": 1010,
+        "created_at": "2026-12-26T07:27:02Z",
+        "closed_at": null,
+        "title": "transpose() leaves the output shape in input order",
+        "labels": [],
+        "assignee": null,
+        "isPullRequest": false
+      },
+      {
+        "state": "open",
         "number": 1009,
         "created_at": "2026-12-24T07:10:07Z",
         "closed_at": null,
